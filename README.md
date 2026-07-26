@@ -1,4 +1,10 @@
-# Zephyr Web
+# Zephyr Web — moved
+
+> **This repository is archived. Development has moved to [jonyen/zephyr](https://github.com/jonyen/zephyr), where this app now lives in the [`web/`](https://github.com/jonyen/zephyr/tree/main/web) directory** alongside the macOS app.
+>
+> The move consolidated both versions of Zephyr into one repository — they share the same Bible text and the same data-generation scripts, which previously had to be kept in sync by hand. The full commit history from this repo was carried over intact, so `git log` in the monorepo still shows everything below.
+>
+> Nothing is lost by archiving: this repo stays readable and clonable. But please open issues and pull requests against [jonyen/zephyr](https://github.com/jonyen/zephyr) from now on.
 
 A web version of [Zephyr](https://github.com/jonyen/zephyr), the minimalist ESV Bible reader for macOS. No accounts, no tracking — highlights, bookmarks, and history live in your browser's localStorage.
 
